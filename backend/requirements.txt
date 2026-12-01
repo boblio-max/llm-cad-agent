@@ -1,7 +1,0 @@
-fastapi
-uvicorn
-websockets
-cadquery
-litellm
-g4f
-pydantic
